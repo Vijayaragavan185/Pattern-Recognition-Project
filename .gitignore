@@ -29,3 +29,20 @@ node_modules/
 Thumbs.db
 desktop.ini
 *.log
+
+# Local recordings, models and review outputs
+data/
+parsed/
+demo_data/
+results/
+figures/
+paper/
+Review_Files/
+deliverables/
+.work/
+*.tmp
+*.npz
+*.pkl
+*.joblib
+*.csv
+!examples/synthetic_can.csv

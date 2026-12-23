@@ -1,0 +1,10 @@
+# Tested with Python 3.14.7 on Windows; portable ranges are in requirements.txt.
+numpy==2.4.3
+pandas==3.0.1
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.10.8
+joblib==1.6.0
+streamlit==1.67.0
+threadpoolctl==3.8.0
+pytest==9.0.2
